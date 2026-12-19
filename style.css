@@ -1,0 +1,59 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    height: clac(567.9 + 40);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(251, 217, 234);
+    border-radius: 20px;
+    width: 400px;
+    padding: 0px 10px 40px;
+}
+.name{
+    display: flex;
+    gap: 30px;
+}
+.first, .second{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+button{
+    padding: 10px 30px;
+    border-radius: 20px;
+    background-color: rgb(250, 163, 250);
+    border: 1px solid violet;
+    font-size: 20px;
+}
+input{
+    border-radius: 10px;
+    height: 30px;
+}
+.grid{
+    display: grid;
+    grid-template: 90px 90px 90px/ 90px 90px 90px;
+    gap: 10px 10px;
+}
+.box{
+    background-color: rgb(249, 249, 249);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-family:'Bodoni Moda', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
